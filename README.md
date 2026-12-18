@@ -13,5 +13,7 @@ brew install sahil30488/tap/sketchybar-menubar
 brew services start sketchybar-menubar
 ```
 
+In a Brewfile: `brew "sahil30488/tap/sketchybar-menubar", trusted: true`.
+
 Each formula builds from source, so it needs the Xcode Command Line Tools
 (`xcode-select --install`).
