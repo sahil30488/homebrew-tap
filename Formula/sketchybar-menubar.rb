@@ -1,8 +1,8 @@
 class SketchybarMenubar < Formula
   desc "Hide SketchyBar while the macOS menu bar is showing"
   homepage "https://github.com/sahil30488/sketchybar-menubar"
-  url "https://github.com/sahil30488/sketchybar-menubar/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "a8079f0aa5e8c91eca030437b2325d61e41583a06cbaff90121ba83f65e36532"
+  url "https://github.com/sahil30488/sketchybar-menubar/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "4ca784084ac52fcbd39132f3fc48ed75234e4e57fd1573c04574615c2e274b9b"
   license "MIT"
   head "https://github.com/sahil30488/sketchybar-menubar.git", branch: "main"
 
