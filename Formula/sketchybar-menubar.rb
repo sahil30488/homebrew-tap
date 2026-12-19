@@ -1,8 +1,8 @@
 class SketchybarMenubar < Formula
   desc "Hide SketchyBar while the macOS menu bar is showing"
   homepage "https://github.com/sahil30488/sketchybar-menubar"
-  url "https://github.com/sahil30488/sketchybar-menubar/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "30c83c2a076eb62dbd19a4fd07283e40b4ac5fde6141c42613460a4bb56dfa7f"
+  url "https://github.com/sahil30488/sketchybar-menubar/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "a7b50414921aae0f9d13dd758cc52ed61f698a280f729a11e5dc246e55133d87"
   license "MIT"
   head "https://github.com/sahil30488/sketchybar-menubar.git", branch: "main"
 
@@ -30,6 +30,10 @@ class SketchybarMenubar < Formula
 
       Run only one copy: either `brew services start sketchybar-menubar`, or start it from
       your sketchybarrc. If you used sketchybar-toggle, stop it first.
+
+      With the brew service, add this as the last line of your sketchybarrc, so a SketchyBar
+      reload or restart does not leave the bar over the menu bar:
+        sketchybar-menubar --resync
     EOS
   end
 
